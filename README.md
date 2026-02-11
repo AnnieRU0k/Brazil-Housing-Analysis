@@ -1,4 +1,3 @@
-![Rent Comparison Plot](rent_comparison.png)
 # Brazil Housing Analysis 🇧🇷
 
 This project analyzes rental prices in various districts of Brazil, converting currency to USD and exploring the relationship between apartment area and cost.
